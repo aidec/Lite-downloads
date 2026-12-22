@@ -1,12 +1,12 @@
 # Aidec 軟體下載
 
-這裡提供 Aidec 開發的桌面軟體安裝檔，目前都是 Windows 64 位元版本，以 Rust 與 Tauri 2 打造。
+這裡提供 Aidec 開發的桌面軟體安裝檔，目前都是 Windows 64 位元版本，介面支援繁體中文、簡體中文、English 與日本語，以 Rust 與 Tauri 2 打造。
 
 ## LiteText
 
 輕量文字編輯器。文字、Markdown、JSON 與 CSV 都能編輯，檔案留在自己的電腦，不需要帳號。
 
-[![LiteText 畫面](https://aidec.tw/project/liteText/images/markdown.webp?v=0.5.1)](https://aidec.tw/project/liteText/)
+[![LiteText 畫面](https://aidec.tw/project/liteText/images/markdown.webp?v=0.6.0)](https://aidec.tw/project/liteText/)
 
 **[下載 LiteText](https://aidec.tw/project/liteText/download.html)**　·　[介紹](https://aidec.tw/project/liteText/)　·　[功能](https://aidec.tw/project/liteText/features.html)　·　[更新紀錄](https://aidec.tw/project/liteText/changelog.html)
 
@@ -14,7 +14,7 @@
 
 檔案傳輸工具。SFTP、FTP、S3、Google Cloud Storage 與 SMB 都在同一個視窗管理，內建 SSH 終端。
 
-[![LiteBridge 畫面](https://aidec.tw/project/liteBridge/images/main.webp?v=0.8.1)](https://aidec.tw/project/liteBridge/)
+[![LiteBridge 畫面](https://aidec.tw/project/liteBridge/images/main.webp?v=0.9.1)](https://aidec.tw/project/liteBridge/)
 
 **[下載 LiteBridge](https://aidec.tw/project/liteBridge/download.html)**　·　[介紹](https://aidec.tw/project/liteBridge/)　·　[功能](https://aidec.tw/project/liteBridge/features.html)　·　[更新紀錄](https://aidec.tw/project/liteBridge/changelog.html)
 
