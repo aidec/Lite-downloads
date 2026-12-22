@@ -26,6 +26,14 @@
 
 **[下載 LiteView](https://aidec.tw/project/liteView/download.html)**　·　[介紹](https://aidec.tw/project/liteView/)　·　[功能](https://aidec.tw/project/liteView/features.html)　·　[更新紀錄](https://aidec.tw/project/liteView/changelog.html)
 
+## LitePaint
+
+輕量圖片編輯器。有圖層、畫筆、裁切和可再修改的文字，適合快速改圖與標註。
+
+[![LitePaint 畫面](https://aidec.tw/project/litePaint/images/main.webp?v=0.2.2)](https://aidec.tw/project/litePaint/)
+
+**[下載 LitePaint](https://aidec.tw/project/litePaint/download.html)**　·　[介紹](https://aidec.tw/project/litePaint/)　·　[功能](https://aidec.tw/project/litePaint/features.html)　·　[更新紀錄](https://aidec.tw/project/litePaint/changelog.html)
+
 ## 找到需要的版本
 
 所有版本都在 [Releases](https://github.com/aidec/Lite-downloads/releases)，標題會寫明軟體名稱與版本。安裝需求與 SHA-256 請看各軟體的下載頁。
