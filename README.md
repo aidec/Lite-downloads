@@ -18,6 +18,14 @@
 
 **[下載 LiteBridge](https://aidec.tw/project/liteBridge/download.html)**　·　[介紹](https://aidec.tw/project/liteBridge/)　·　[功能](https://aidec.tw/project/liteBridge/features.html)　·　[更新紀錄](https://aidec.tw/project/liteBridge/changelog.html)
 
+## LiteView
+
+圖片瀏覽器。用圖片牆找圖、並排比較最多 6 張，也能批次壓縮或轉成 WebP。
+
+[![LiteView 畫面](https://aidec.tw/project/liteView/images/main.webp?v=0.2.2)](https://aidec.tw/project/liteView/)
+
+**[下載 LiteView](https://aidec.tw/project/liteView/download.html)**　·　[介紹](https://aidec.tw/project/liteView/)　·　[功能](https://aidec.tw/project/liteView/features.html)　·　[更新紀錄](https://aidec.tw/project/liteView/changelog.html)
+
 ## 找到需要的版本
 
 所有版本都在 [Releases](https://github.com/aidec/Lite-downloads/releases)，標題會寫明軟體名稱與版本。安裝需求與 SHA-256 請看各軟體的下載頁。
