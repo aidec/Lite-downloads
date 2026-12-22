@@ -23,4 +23,8 @@ Windows 上的輕量文字編輯器。文字、Markdown、JSON 與 CSV 都能編
 - [所有軟體與線上工具](https://aidec.tw/project/)
 - [AIDEC Space 首頁](https://aidec.tw/)
 
+## 聯絡
+
+問題或建議請寄到 [opweb666@gmail.com](mailto:opweb666@gmail.com)。
+
 這個儲存庫只提供安裝檔，不含原始碼。
