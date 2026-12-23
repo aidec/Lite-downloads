@@ -22,7 +22,7 @@
 
 區塊筆記軟體。筆記存在自己的電腦，可以匯入 Notion，也能加密同步到自己的雲端空間。
 
-[![LiteNote 畫面](https://aidec.tw/project/liteNote/images/main.webp?v=0.22.2)](https://aidec.tw/project/liteNote/)
+[![LiteNote 畫面](https://aidec.tw/project/liteNote/images/main.webp?v=0.24.0)](https://aidec.tw/project/liteNote/)
 
 **[下載 LiteNote](https://aidec.tw/project/liteNote/download.html)**　·　[介紹](https://aidec.tw/project/liteNote/)　·　[功能](https://aidec.tw/project/liteNote/features.html)　·　[更新紀錄](https://aidec.tw/project/liteNote/changelog.html)
 
