@@ -20,9 +20,11 @@
 
 ## LiteNote
 
-區塊筆記軟體。筆記存在自己的電腦，可以匯入 Notion，也能加密同步到自己的雲端空間。
+區塊筆記軟體。筆記存在自己的電腦，可以匯入 Notion，也能加密同步到自己的雲端空間。支援筆記互相連結、畫布、流程圖與即時同步。
 
-[![LiteNote 畫面](https://aidec.tw/project/liteNote/images/main.webp?v=0.24.0)](https://aidec.tw/project/liteNote/)
+實驗性功能：圖片與附件另外放在 S3、Cloudflare R2 或 Google Drive，GitHub、Google 試算表與 Google 文件串接，Workers AI，以及雲端自動化。
+
+[![LiteNote 畫面](https://aidec.tw/project/liteNote/images/main.webp?v=0.33.0)](https://aidec.tw/project/liteNote/)
 
 **[下載 LiteNote](https://aidec.tw/project/liteNote/download.html)**　·　[介紹](https://aidec.tw/project/liteNote/)　·　[功能](https://aidec.tw/project/liteNote/features.html)　·　[更新紀錄](https://aidec.tw/project/liteNote/changelog.html)
 
