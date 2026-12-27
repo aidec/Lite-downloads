@@ -12,9 +12,9 @@
 
 ## LiteBridge
 
-檔案傳輸工具。SFTP、FTP、S3、Google Cloud Storage 與 SMB 都在同一個視窗管理，內建 SSH 終端。
+檔案傳輸工具。SFTP、FTP、S3、Google Cloud Storage 與 SMB 都在同一個視窗管理，內建 SSH 終端。可以在遠端直接移動檔案，影片與音訊邊讀邊播。
 
-[![LiteBridge 畫面](https://aidec.tw/project/liteBridge/images/main.webp?v=0.11.1)](https://aidec.tw/project/liteBridge/)
+[![LiteBridge 畫面](https://aidec.tw/project/liteBridge/images/main.webp?v=0.12.2)](https://aidec.tw/project/liteBridge/)
 
 **[下載 LiteBridge](https://aidec.tw/project/liteBridge/download.html)**　·　[介紹](https://aidec.tw/project/liteBridge/)　·　[功能](https://aidec.tw/project/liteBridge/features.html)　·　[更新紀錄](https://aidec.tw/project/liteBridge/changelog.html)
 
