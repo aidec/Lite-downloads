@@ -1,5 +1,7 @@
 # Aidec 軟體下載
 
+**繁體中文** | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
+
 這裡提供 Aidec 開發的桌面軟體安裝檔，全部支援 Windows 64 位元，LiteText、LiteBridge 與 LiteNote 也有 M 系列 Mac 版。介面支援繁體中文、簡體中文、English 與日本語，以 Rust 與 Tauri 2 打造。
 
 ## LiteText
