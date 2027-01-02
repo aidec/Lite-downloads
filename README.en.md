@@ -26,7 +26,7 @@ A block-based note app. Notes are stored on your computer. Import from Notion, o
 
 Experimental features: storing images and attachments separately in S3, Cloudflare R2 or Google Drive, connections to GitHub, Google Sheets and Google Docs, Workers AI, and automation in the cloud.
 
-[![LiteNote screenshot](https://aidec.tw/project/liteNote/images/english.webp?v=0.34.4)](https://aidec.tw/project/en/liteNote/)
+[![LiteNote screenshot](https://aidec.tw/project/liteNote/images/english.webp?v=0.35.0)](https://aidec.tw/project/en/liteNote/)
 
 **[Download LiteNote](https://aidec.tw/project/en/liteNote/download.html)** · [Overview](https://aidec.tw/project/en/liteNote/) · [Features](https://aidec.tw/project/en/liteNote/features.html) · [Changelog](https://aidec.tw/project/en/liteNote/changelog.html)
 

@@ -26,7 +26,7 @@
 
 实验性功能：图片与附件另外放在 S3、Cloudflare R2 或 Google Drive，GitHub、Google 表格与 Google 文档连接，Workers AI，以及云端自动化。
 
-[![LiteNote 界面](https://aidec.tw/project/liteNote/images/main.webp?v=0.34.4)](https://aidec.tw/project/zh-CN/liteNote/)
+[![LiteNote 界面](https://aidec.tw/project/liteNote/images/main.webp?v=0.35.0)](https://aidec.tw/project/zh-CN/liteNote/)
 
 **[下载 LiteNote](https://aidec.tw/project/zh-CN/liteNote/download.html)**　·　[介绍](https://aidec.tw/project/zh-CN/liteNote/)　·　[功能](https://aidec.tw/project/zh-CN/liteNote/features.html)　·　[更新记录](https://aidec.tw/project/zh-CN/liteNote/changelog.html)
 

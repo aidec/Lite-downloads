@@ -26,7 +26,7 @@ Aidec が開発したデスクトップソフトのインストーラーを公�
 
 実験的な機能：S3、Cloudflare R2、Google Drive への画像と添付ファイルの分離保存、GitHub・Google スプレッドシート・Google ドキュメントとの連携、Workers AI、クラウドでの自動化。
 
-[![LiteNote の画面](https://aidec.tw/project/liteNote/images/main.webp?v=0.34.4)](https://aidec.tw/project/ja/liteNote/)
+[![LiteNote の画面](https://aidec.tw/project/liteNote/images/main.webp?v=0.35.0)](https://aidec.tw/project/ja/liteNote/)
 
 **[LiteNote をダウンロード](https://aidec.tw/project/ja/liteNote/download.html)**　·　[概要](https://aidec.tw/project/ja/liteNote/)　·　[機能](https://aidec.tw/project/ja/liteNote/features.html)　·　[更新履歴](https://aidec.tw/project/ja/liteNote/changelog.html)
 
