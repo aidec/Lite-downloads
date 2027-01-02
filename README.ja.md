@@ -6,9 +6,9 @@ Aidec が開発したデスクトップソフトのインストーラーを公�
 
 ## LiteText
 
-軽量なテキストエディターです。テキスト、Markdown、JSON、CSV を編集でき、数百 MB から数 GB のテキストファイルも開けます。ファイルは自分のパソコンに残り、アカウントは不要です。
+軽量なテキストエディターです。テキスト、Markdown、JSON、CSV を編集でき、Markdown の数式も整形表示します。数百 MB から数 GB のテキストファイルも開けます。ファイルは自分のパソコンに残り、アカウントは不要です。
 
-[![LiteText の画面](https://aidec.tw/project/liteText/images/markdown.webp?v=0.8.4)](https://aidec.tw/project/ja/liteText/)
+[![LiteText の画面](https://aidec.tw/project/liteText/images/markdown.webp?v=0.9.1)](https://aidec.tw/project/ja/liteText/)
 
 **[LiteText をダウンロード](https://aidec.tw/project/ja/liteText/download.html)**　·　[概要](https://aidec.tw/project/ja/liteText/)　·　[機能](https://aidec.tw/project/ja/liteText/features.html)　·　[更新履歴](https://aidec.tw/project/ja/liteText/changelog.html)
 

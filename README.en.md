@@ -6,9 +6,9 @@ Installers for desktop software made by Aidec. Everything runs on 64-bit Windows
 
 ## LiteText
 
-A lightweight text editor. Edit text, Markdown, JSON and CSV, and open text files from several hundred MB to several GB. Your files stay on your computer, and no account is needed.
+A lightweight text editor. Edit text, Markdown, JSON and CSV, see math formulas typeset in Markdown, and open text files from several hundred MB to several GB. Your files stay on your computer, and no account is needed.
 
-[![LiteText screenshot](https://aidec.tw/project/liteText/images/english.webp?v=0.8.4)](https://aidec.tw/project/en/liteText/)
+[![LiteText screenshot](https://aidec.tw/project/liteText/images/english.webp?v=0.9.1)](https://aidec.tw/project/en/liteText/)
 
 **[Download LiteText](https://aidec.tw/project/en/liteText/download.html)** · [Overview](https://aidec.tw/project/en/liteText/) · [Features](https://aidec.tw/project/en/liteText/features.html) · [Changelog](https://aidec.tw/project/en/liteText/changelog.html)
 

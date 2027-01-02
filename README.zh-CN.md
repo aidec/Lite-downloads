@@ -6,9 +6,9 @@
 
 ## LiteText
 
-轻量文本编辑器。文字、Markdown、JSON 与 CSV 都能编辑，也能打开数百 MB 到数 GB 的文本文件。文件留在自己的电脑，不需要账号。
+轻量文本编辑器。文字、Markdown、JSON 与 CSV 都能编辑，Markdown 可以排版数学公式，也能打开数百 MB 到数 GB 的文本文件。文件留在自己的电脑，不需要账号。
 
-[![LiteText 界面](https://aidec.tw/project/liteText/images/markdown.webp?v=0.8.4)](https://aidec.tw/project/zh-CN/liteText/)
+[![LiteText 界面](https://aidec.tw/project/liteText/images/markdown.webp?v=0.9.1)](https://aidec.tw/project/zh-CN/liteText/)
 
 **[下载 LiteText](https://aidec.tw/project/zh-CN/liteText/download.html)**　·　[介绍](https://aidec.tw/project/zh-CN/liteText/)　·　[功能](https://aidec.tw/project/zh-CN/liteText/features.html)　·　[更新记录](https://aidec.tw/project/zh-CN/liteText/changelog.html)
 
